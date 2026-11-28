@@ -38,6 +38,6 @@ Tubeリモコン（以下「本アプリ」）のプライバシーポリシー�
 
 TubeRemote ("the App") does not collect personal information. No account is required, and the App contains no advertising or analytics SDKs. Playlists and playback state are stored only on your device. For its core features, the App communicates with external services: YouTube (Google LLC) for video pages, search, and thumbnails, SponsorBlock (a bundled extension) for segment data, and uBlock Origin (a bundled extension) for filter list updates. Information involved in those communications is handled under each provider's privacy policy. The developer does not otherwise share user information with third parties.
 
-Contact: (your email address here)
+Contact: ishiidroid@gmail.com
 
 Effective: November 28, 2026
