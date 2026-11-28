@@ -14,8 +14,7 @@ Tubeリモコン（以下「本アプリ」）のプライバシーポリシー�
 
 本アプリの機能上、次の外部サービスと通信します。これらの通信に伴う情報の取り扱いは、各サービス提供者のプライバシーポリシーに従います。
 
-- YouTube（Google LLC）: 動画ページの表示およびサムネイル画像の取得のため、動画IDなどが送信されます。
-- Pipedインスタンス: 動画の検索のため、検索語句が送信されます。
+- YouTube（Google LLC）: 動画ページの表示、検索、サムネイル画像の取得のため、検索語句や動画IDなどが送信されます。
 - SponsorBlock: 同梱の拡張機能が、区間データの取得のため動画IDをSponsorBlockのサーバーへ送信します。
 - uBlock Origin: 同梱の拡張機能が、フィルタリストの更新データを取得します。
 
@@ -37,7 +36,7 @@ Tubeリモコン（以下「本アプリ」）のプライバシーポリシー�
 
 # Privacy Policy (Summary)
 
-TubeRemote ("the App") does not collect personal information. No account is required, and the App contains no advertising or analytics SDKs. Playlists and playback state are stored only on your device. For its core features, the App communicates with external services: YouTube (Google LLC) for video pages and thumbnails, Piped instances for search queries, SponsorBlock (a bundled extension) for segment data, and uBlock Origin (a bundled extension) for filter list updates. Information involved in those communications is handled under each provider's privacy policy. The developer does not otherwise share user information with third parties.
+TubeRemote ("the App") does not collect personal information. No account is required, and the App contains no advertising or analytics SDKs. Playlists and playback state are stored only on your device. For its core features, the App communicates with external services: YouTube (Google LLC) for video pages, search, and thumbnails, SponsorBlock (a bundled extension) for segment data, and uBlock Origin (a bundled extension) for filter list updates. Information involved in those communications is handled under each provider's privacy policy. The developer does not otherwise share user information with third parties.
 
 Contact: (your email address here)
 
